@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Koury Warren's Siemens NX mechanical engineering portfolio: an adjustable mobile whiteboard modeled as a 28-file CAD assembly." />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta property="og:title" content="Koury Warren — Mobile Whiteboard CAD" />
+    <meta property="og:description" content="A mechanical engineering portfolio project designed and assembled in Siemens NX." />
+    <meta property="og:image" content="assets/images/whiteboard-assembly-preview.png" />
+    <title>Koury Warren — Mobile Whiteboard CAD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Koury Warren, home">
+        <span>KW</span>
+        <span class="wordmark-name">Koury Warren</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#project">Project</a>
+        <a href="#system">System</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-cta" href="mailto:32kouryw@gmail.com">Let’s talk <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Mechanical Engineering Portfolio · 2026</p>
+          <h1 id="hero-title">Ideas should<br />move <em>freely.</em></h1>
+          <p class="hero-intro">An adjustable mobile whiteboard engineered in Siemens NX—from the smallest locking pin to the complete rolling assembly.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#project">Explore the build <span aria-hidden="true">↓</span></a>
+            <a class="button button-text" href="assets/cad/Whiteboard-CAD-NX.zip" download>Download CAD <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="coordinate coordinate-x">X&nbsp;&nbsp;1240</div>
+          <div class="coordinate coordinate-y">Y&nbsp;&nbsp;0860</div>
+          <div class="model-stage">
+            <div class="model-halo"></div>
+            <img src="assets/images/whiteboard-assembly-preview.png" alt="Siemens NX preview of the complete mobile whiteboard assembly" />
+          </div>
+          <div class="figure-label">
+            <span>01</span>
+            <p>Final assembly<br /><strong>Isometric view</strong></p>
+          </div>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span></span> Scroll to inspect</div>
+      </section>
+
+      <section class="project-intro" id="project">
+        <div class="section-index">01 / Overview</div>
+        <div class="project-heading reveal">
+          <p class="eyebrow"><span></span> The brief</p>
+          <h2>Designing movement<br />into the workspace.</h2>
+        </div>
+        <div class="project-summary reveal">
+          <p>The project explores a mobile whiteboard platform built around adjustability, stability, and serviceable mechanical connections. A broad wheelbase supports a framed writing surface while a linkage-and-support system controls position.</p>
+          <p>Every visible function was resolved as a modeled component, then brought together and checked in a complete Siemens NX assembly.</p>
+        </div>
+        <div class="metrics" role="list" aria-label="Project metrics">
+          <article class="metric reveal" role="listitem"><strong>28</strong><span>NX part &amp;<br />assembly files</span></article>
+          <article class="metric reveal" data-delay="80" role="listitem"><strong>01</strong><span>Complete system<br />assembly</span></article>
+          <article class="metric reveal" data-delay="160" role="listitem"><strong>NX</strong><span>Siemens NX<br />2306 CAD</span></article>
+          <article class="metric reveal" data-delay="240" role="listitem"><strong>360°</strong><span>Mobile access<br />on casters</span></article>
+        </div>
+      </section>
+
+      <section class="system" id="system">
+        <div class="section-index light">02 / System architecture</div>
+        <div class="system-heading reveal">
+          <p class="eyebrow light"><span></span> Design breakdown</p>
+          <h2>One system.<br /><em>Four mechanical stories.</em></h2>
+        </div>
+        <div class="system-grid">
+          <article class="system-card reveal">
+            <div class="card-number">A / 01</div><div class="card-icon frame-icon" aria-hidden="true"></div>
+            <h3>Board &amp; frame</h3><p>A rigid perimeter carries the writing surface while locating its rotating and support interfaces.</p>
+            <ul><li>Board panel</li><li>Outer frame</li><li>Small frame pin</li></ul>
+          </article>
+          <article class="system-card reveal" data-delay="80">
+            <div class="card-number">A / 02</div><div class="card-icon linkage-icon" aria-hidden="true"></div>
+            <h3>Positioning linkage</h3><p>A hydraulic-assisted support arrangement manages the board’s position and structural load path.</p>
+            <ul><li>Hydraulic member</li><li>Attachment bar</li><li>Turn shaft</li></ul>
+          </article>
+          <article class="system-card reveal" data-delay="160">
+            <div class="card-number">A / 03</div><div class="card-icon base-icon" aria-hidden="true"></div>
+            <h3>Support structure</h3><p>The stand frame and support bars create a wide, triangulated footprint for working stability.</p>
+            <ul><li>Stand frame</li><li>Support bar</li><li>Pin &amp; lock</li></ul>
+          </article>
+          <article class="system-card reveal" data-delay="240">
+            <div class="card-number">A / 04</div><div class="card-icon wheel-icon" aria-hidden="true"></div>
+            <h3>Mobile base</h3><p>Wheel frames, axles, and support wheels let the full assembly move where collaboration happens.</p>
+            <ul><li>Wheel assembly</li><li>Wheel axle</li><li>Support wheel</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof">
+        <div class="proof-visual reveal">
+          <div class="blueprint-lines" aria-hidden="true"></div>
+          <img src="assets/images/whiteboard-assembly-preview.png" alt="CAD assembly preview showing the mobile frame, board, supports and wheels" loading="lazy" />
+          <div class="callout callout-one"><span>01</span> Framed board</div>
+          <div class="callout callout-two"><span>02</span> Support linkage</div>
+          <div class="callout callout-three"><span>03</span> Mobile base</div>
+        </div>
+        <div class="proof-copy reveal">
+          <p class="eyebrow"><span></span> Engineering intent</p>
+          <h2>Built as parts.<br />Validated as a whole.</h2>
+          <p>The assembly is organized around practical, recognizable hardware: pins, shafts, axles, frame members, wheels, and a hydraulic support. Modeling each element separately keeps the design understandable and ready for continued refinement.</p>
+          <div class="deliverables">
+            <div><span>01</span><p><strong>Native CAD source</strong>Original Siemens NX parts are included for design review.</p></div>
+            <div><span>02</span><p><strong>Assembly structure</strong>Dedicated subassemblies keep the system organized.</p></div>
+            <div><span>03</span><p><strong>Design communication</strong>A clear system breakdown makes the engineering easy to evaluate.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-main reveal">
+          <p class="eyebrow light"><span></span> The engineer</p>
+          <h2>Koury Warren</h2>
+          <p class="about-role">Senior Mechanical Engineering student<br />Miami University · Class of 2027</p>
+        </div>
+        <div class="about-body reveal">
+          <p>I’m a hands-on problem solver interested in CAD modeling, equipment design, and the practical work of making systems perform better.</p>
+          <p>My experience spans mechanical design, equipment maintenance, team leadership, and running my own service business—always with an eye toward reliability, efficiency, and measurable improvement.</p>
+          <div class="skill-row"><span>AutoCAD</span><span>MATLAB</span><span>RStudio</span><span>Equipment design</span><span>Technical leadership</span></div>
+        </div>
+      </section>
+
+      <section class="contact">
+        <p class="eyebrow"><span></span> Available for internship opportunities</p>
+        <h2>Let’s build something<br /><em>that works.</em></h2>
+        <a href="mailto:32kouryw@gmail.com">32kouryw@gmail.com <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer><span>© <span id="year">2026</span> Koury Warren</span><span>Mechanical Engineering · Cincinnati, Ohio</span><a href="#top">Back to top ↑</a></footer>
+  </body>
+</html>
